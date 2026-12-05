@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chipmap"
+version = "0.2.0"
+description = "Fiducial-based coordinate mapping, diagnostics and stage scanning for fixed-target serial-crystallography chips"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21"]
+
+[project.optional-dependencies]
+gui = ["PyQt5>=5.15", "matplotlib>=3.5"]
+thorlabs = ["pylablib>=1.4"]
+test = ["pytest>=7"]
+
+[project.scripts]
+chipmap = "chipmap.cli:main"
+chipmap-gui = "chipmap.gui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["chipmap*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

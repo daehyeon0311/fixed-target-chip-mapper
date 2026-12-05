@@ -1,0 +1,12 @@
+{
+  "_comment": "Example only. Replace serial numbers with those printed on your controllers (or from chipmap.stage.thorlabs.list_devices()). Limits are in chipmap stage coordinates (mm) and must be set to the real safe travel of your assembly.",
+  "backend": "thorlabs_kinesis",
+  "max_velocity_mm_s": 2.0,
+  "move_timeout_s": 30,
+  "home_timeout_s": 120,
+  "axes": {
+    "x": {"serial": "27000001", "scale": "stage", "sign": 1,  "offset_mm": 0.0, "limits_mm": [0.0, 25.0]},
+    "y": {"serial": "27000002", "scale": "stage", "sign": 1,  "offset_mm": 0.0, "limits_mm": [0.0, 25.0]},
+    "z": {"serial": "27000003", "scale": "stage", "sign": -1, "offset_mm": 0.0, "limits_mm": [-12.0, 0.0]}
+  }
+}

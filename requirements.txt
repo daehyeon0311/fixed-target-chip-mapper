@@ -1,0 +1,5 @@
+numpy>=1.21
+PyQt5>=5.15        # GUI only
+matplotlib>=3.5    # GUI plot and docs figures only
+pytest>=7          # tests
+# pylablib>=1.4    # optional: Thorlabs Kinesis stage backend
